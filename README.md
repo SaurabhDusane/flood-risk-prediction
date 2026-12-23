@@ -2,7 +2,7 @@
 
 Seven regression models compared on the same task: predicting flood probability from 20 meteorological, topographic, hydrologic and infrastructure features, with 1.1M labelled records.
 
-Final project for CSE 572 (Data Mining), Arizona State University.
+Final project for CSE 572 (Data Mining), Arizona State University, by Saurabh Nilesh Dusane, Hrisika Akila Jagdeep and Neeraj Suresh Narayanan.
 
 [Case study](https://portfolio-website-two-sigma-63.vercel.app/projects/urban-flood-risk) · [Results](#results) · [Run it](#run-it)
 
